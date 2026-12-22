@@ -6,7 +6,7 @@ Hello all,
 
 I'm gonna make it quick and to the point: I'm extremely passionate about sky co-op, and have been very frustrated with the bugs- and it's no one's fault! As I've been bugtesting and making patches- i've found that it's VERY time consuming.
 
-Speaking of which: **I'VE BEEN FIXING AS MANY ISSUES LISTED HERE, AND SELF FOUND ONES- FOR THE PAST WEEK.** Bugtesting, both in singleplayer and multiplayer, with two clients who helped test mp functionality and serverside vs clientside issues. I'm not finished yet, and plan to make many updates.
+Speaking of which: **I'VE BEEN FIXING AS MANY ISSUES LISTED IN THE BUG REPORTS SECTION OF THE OG MOD, AND SELF FOUND ONES- FOR THE PAST WEEK.** Bugtesting, both in singleplayer and multiplayer, with two clients who helped test mp functionality and serverside vs clientside issues. I'm not finished yet, and plan to make many updates.
 
 <html>
 <body>
