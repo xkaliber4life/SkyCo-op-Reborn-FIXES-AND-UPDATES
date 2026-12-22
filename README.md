@@ -120,8 +120,5 @@ PLEASE COMMENT ANY DESIRED FIXES OR FEATURES AND i'LL TRY TO FIX THEM, JUST KNOW
 
 <p dir="ltr">Sky Co-op REBORN is the work of its own developer. These mods only fix and extend it.</p><!--EndFragment-->
 
-[SkyCoopFixMods-Source.zip](https://github.com/user-attachments/files/36732540/SkyCoopFixMods-Source.zip)
-[SkyCoopFixMods.zip](https://github.com/user-attachments/files/36732541/SkyCoopFixMods.zip)
-
 </body>
 </html>
