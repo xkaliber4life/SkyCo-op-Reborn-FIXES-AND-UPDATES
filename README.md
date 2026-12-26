@@ -67,19 +67,6 @@ ModSettings.dll : A fixed/branch build of ModSettings so the settings menu works
 </div>
 <br><br>
 <p dir="ltr">The <code dir="ltr">Source</code> zip has the full source code for every mod, with comments explaining how each part works.</p>
-
-<hr>
-<h2 dir="ltr">Changes so far</h2>
-
-<ul dir="ltr">
-<li><strong>Players:</strong> smooth movement, no more stuck poses, missing clothing fixed, real held items and working held lights, seated poses, map icons with custom colours.</li>
-<li><strong>Weather and time:</strong> shared weather and auroras with smooth changes, synced clock and journal days, timed actions fixed, research books work.</li>
-<li><strong>Wildlife:</strong> corpses stay put, fairer respawns, cougar notice fixed, broken area saves guarded.</li>
-<li><strong>World:</strong> furniture and decorations shared and saved by the host. Broken-down items stay gone. Containers, coolers and curing boxes stay in sync. Modded loot and food mods work. Houses with several copies (Milton houses) are handled. Leftovers from deleted saves no longer show up in new games.</li>
-<li><strong>New:</strong> framed photos show for everyone, tip-ups (and their fish) can only be taken once, and clients see other players on the region map again. <em>These three haven't been tested in play yet.</em></li>
-<li><strong>Fixed crashes:</strong> a huge log flood and an invisible shotgun caused by the AudioManager mod.</li>
-</ul>
-
 <hr>
 <h2 dir="ltr">Known issues</h2>
 
