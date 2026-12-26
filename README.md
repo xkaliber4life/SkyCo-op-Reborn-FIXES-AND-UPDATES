@@ -1,6 +1,4 @@
 # SkyCo-op-Reborn-FIXES-AND-UPDATES
-One of the sky co-op devs (or just contributors) didn't clearly read what I said about AI use and immediately shut down my post. Their rudeness and shortsightedness aside: I used Claude to scan bugs, logs, the game's deep nitty gritty code, and my own code. The projects, fixes, and features are all by me using things that already exist in the game.
-
 
 Hello all,
 
@@ -8,6 +6,7 @@ I'm gonna make it quick and to the point: I'm extremely passionate about sky co-
 
 Speaking of which: **I'VE BEEN FIXING AS MANY ISSUES LISTED IN THE BUG REPORTS SECTION OF THE OG MOD, AND SELF FOUND ONES- FOR THE PAST WEEK.** Bugtesting, both in singleplayer and multiplayer, with two clients who helped test mp functionality and serverside vs clientside issues. I'm not finished yet, and plan to make many updates.
 
+Now the nitty gritty:
 <html>
 <body>
 <!--StartFragment--><h1 dir="ltr">Sky Co-op Fix Mods for The Long Dark</h1>
