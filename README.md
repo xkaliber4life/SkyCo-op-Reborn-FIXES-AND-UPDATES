@@ -18,7 +18,8 @@ Now the nitty gritty:
 <blockquote dir="ltr">
 <p dir="ltr"><strong>NOTICE: AI-ASSISTED DEVELOPMENT</strong>
 An AI tool (Claude) was used during development of these mods. It worked as a tool under the author's direction. All design decisions and final approval were made by the author. I did plenty of the coding by hand, and mostly used Claude to read logs, bugs, errors, and the game/base mod's code. I did not let it create anything "New" or "Unique" and only used it to organize and manage what was already there, since as a human I cannot read 2 million lines of red errors very quickly...
-<strong>If the involvement of AI in any capacity is a concern for you, do not install these mods.</strong></p>
+
+<br><strong>If the involvement of AI in any capacity is a concern for you, do not install these mods.</strong></p>
 
 </blockquote>
 
